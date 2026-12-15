@@ -47,6 +47,9 @@ A wide logo.
   </a>
 </div>
 
+[Static data repository homepage](
+  README.md)
+
 ### License
 
 LibEVM is developed by Pellegrino Prevete and released under the
