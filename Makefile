@@ -86,8 +86,7 @@ build-html:
 	  *".html" \
 	  *".tags" \
 	  *".png" \
-	  *".jpg" \
-	  *".xcf" \
+	  *".svg" \
 	  "build"; \
 	for _file in *"tags.html"; do \
 	  sed \
@@ -230,9 +229,8 @@ build-gh-pages:
 	git \
 	  add \
 	    "COPYING" \
-	    *".jpg" \
 	    *".png" \
-	    *".xcf" \
+	    *".svg" \
 	    *".html"; \
 	git \
  	  commit \
