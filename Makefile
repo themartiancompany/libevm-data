@@ -26,7 +26,7 @@
 
 SHELL ?= bash
 _VERSION ?= 0.0.0
-_PROJECT=ur
+_PROJECT=libevm
 _DATA_TYPE ?= data
 _GHPAGES_CUSTOM_DOMAIN ?= true
 _DOMAIN_ROOT ?= humaninstrumentalityproject.org
