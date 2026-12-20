@@ -24,9 +24,9 @@
 <div
    align="center">
   <a
-     href="https://github.com/themartiancompany/libevm">
+     href="https://libevm.humaninstrumentalityproject.org">
     <img
-       src="https://raw.githubusercontent.com/themartiancompany/libevm-data/36089d1f9682e421633c28c62339e63163f13b3a/libevm-wide.png"
+       src="libevm-wide.png"
        width="500"
     />
   </a>
@@ -35,13 +35,31 @@
 This repository contains
 Ethereum Virtual Machine Library
 ([`libEVM`](
-  https://github.com/themartiancompany/dogeos))
+  https://libevm.humaninstrumentalityproject.org))
 source repository static binary data.
 
 - [Logos](
      logos.md)
+- [Authors](
+     AUTHORS.rst)
+
+
+A mirror of the source code to build this website
+and the resources included in it is on The Martian
+Company's Github on
+[`themartiancompany/libevm-data`](
+  https://github.com/themartiancompany/libevm-data).
+
+A mirror of this page is on
+the repository's
+[Github pages](
+  https://themartiancompany.github.io/libevm-data).
+
 
 ### License
 
 LibEVM is developed by Pellegrino Prevete and released under the
 terms of the GNU Affero General Public License version 3.
+
+### [Project's homepage](
+      https://libevm.humaninstrumentalityproject.org)
